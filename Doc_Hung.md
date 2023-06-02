@@ -1,4 +1,3 @@
-![image](https://github.com/DANGHAI11/GitITern/assets/135315831/27615f2d-3feb-4745-a2d3-db3648584cfe)
 
 ![image](https://github.com/DANGHAI11/GitITern/assets/135315831/0c4d6d72-5bfa-4fd8-8f68-2fb2592f0a33)
 
